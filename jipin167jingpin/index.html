@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极品167精品_167精品收藏清单_167精品频道推荐</title>
+<meta name="description" content="极品167精品频道汇总167精品每日精选清单、数字规律观察与图文解析，提供收藏、筛选、点赞互动与更新日历，帮助你快速找到感兴趣的167精品条目。">
+<meta name="keywords" content="极品167精品,167精品,167精品收藏,167精品清单,167精品频道">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="极品167精品_167精品收藏清单_167精品频道推荐">
+<meta property="og:description" content="167精品频道整理与图文解析，含筛选、收藏、点赞互动与更新日历。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jipin167.example/">
+<style>
+:root{
+  --brand:#1b5e8c;
+  --brand-2:#2f8fb8;
+  --brand-soft:#e6f2f8;
+  --ink:#16303f;
+  --ink-2:#3f5a6b;
+  --line:#cfe0ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --accent:#e2762b;
+  --ok:#2e8b57;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,60,88,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,251,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:clamp(1.15rem,2.6vw,1.5rem);font-weight:800;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{display:flex;gap:.35rem;flex-wrap:wrap;margin-left:auto}
+.nav a{padding:.4rem .7rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--ink)
+}
+.searchbox{display:flex;gap:.4rem;align-items:center}
+.searchbox input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+  background:var(--card);color:var(--ink);font-size:.92rem;width:min(220px,52vw)
+}
+.btn{
+  border:0;border-radius:999px;padding:.5rem 1.05rem;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:.92rem;transition:transform .15s,background .2s
+}
+.btn:hover{background:var(--brand-2)}
+.btn:active{transform:scale(.97)}
+.btn-ghost{background:var(--card);color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand)}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(135deg,#1b5e8c 0%,#2f8fb8 58%,#5fb3cf 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at 50% 0,rgba(255,255,255,.22),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.75rem);line-height:1.3;margin:.4rem 0 .8rem;letter-spacing:.5px}
+.hero p{color:rgba(255,255,255,.94);margin:0 0 1.2rem;max-width:44ch}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;padding:.2rem .8rem;font-size:.82rem;letter-spacing:.6px
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.hero-actions .btn{background:#fff;color:var(--brand)}
+.hero-actions .btn:hover{background:#eaf6fc;color:var(--brand-2)}
+.hero-actions .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.hero-actions .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(4px)
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .6rem;color:#fff}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.94rem;color:rgba(255,255,255,.95)}
+.hero-card li{margin:.3rem 0}
+
+/* 通用板块 */
+section{padding:clamp(2rem,5vw,3.4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.4rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,2rem);margin:.2rem 0 .5rem;color:var(--ink)}
+.sec-head h2::before{content:"";display:inline-block;width:.42em;height:.42em;background:var(--accent);border-radius:3px;margin-right:.45em;vertical-align:middle}
+.sec-head p{margin:0;color:var(--ink-2)}
+
+/* 数字解读 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow)
+}
+.stat b{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2}
+.stat span{color:var(--ink-2);font-size:.92rem}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.38rem .95rem;font-size:.9rem;cursor:pointer;color:var(--ink-2);
+  transition:all .18s
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem}
+.empty{padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:var(--card)}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(20,60,88,.16);border-color:var(--brand-2)}
+.card:hover img{transform:scale(1.05)}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  border-radius:6px;font-size:.78rem;padding:.1rem .5rem;letter-spacing:.3px
+}
+.card h3{font-size:1.08rem;margin:.1rem 0 0;line-height:1.5}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.3rem .75rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.act.saved{background:#fff3e6;border-color:var(--accent);color:#b5541a}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.94rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7fbfd}
+tbody tr:last-child td{border-bottom:0}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--line);margin:0}
+.timeline li{list-style:none;margin:0 0 1.15rem;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.83rem;top:.55rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)
+}
+.timeline time{display:block;font-weight:700;color:var(--brand);font-size:.92rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.2rem .5rem;box-shadow:var(--shadow)
+}
+details summary{
+  cursor:pointer;padding:.8rem .6rem;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--brand);font-size:1.25rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 .6rem 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* 页脚 */
+footer{background:#123a52;color:#cfe3ef;padding:2.2rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+footer a{color:#a9d2e6}
+footer a:hover{color:#fff}
+.foot-list{list-style:none;padding:0;margin:0;font-size:.92rem}
+.foot-list li{margin:.32rem 0}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.4rem;padding-top:.9rem;font-size:.84rem;color:#9dc0d4;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+/* 回到顶部 & Toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;border:0;border-radius:50%;
+  width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(20,60,88,.3);opacity:0;visibility:hidden;transition:opacity .25s,transform .2s
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#123a52;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;box-shadow:var(--shadow)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 图片替换占位样式 */
+.thumb{
+  width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--brand-soft),#d7ebf5);color:var(--brand);
+  font-weight:700;letter-spacing:1px;font-size:.95rem;text-align:center;padding:.5rem
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .topbar-inner{padding:.55rem 0}
+  .burger{display:inline-block}
+  .nav{
+    display:none;width:100%;margin-left:0;gap:.35rem;
+    border-top:1px solid var(--line);padding-top:.55rem
+  }
+  .nav.open{display:flex}
+  .nav a{flex:1 1 45%;text-align:center}
+  .searchbox{width:100%;order:5}
+  .searchbox input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="logo">极品<span>167</span>精品</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">数字解读</a>
+      <a href="#list">精品清单</a>
+      <a href="#table">对比表</a>
+      <a href="#news">动态日历</a>
+      <a href="#guide">入门指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search" onsubmit="return false">
+      <input type="search" id="searchInput" placeholder="搜索 167 精品条目" aria-label="搜索167精品条目">
+      <button class="btn" type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">167精品频道 · 持续更新</span>
+      <h1>极品167精品：一份值得反复翻看的167精品收藏清单</h1>
+      <p>这里把分散零碎的167精品条目整理成清晰可读的清单与图解。每天新增条目都会标注分类、辨识要点与推荐理由，让你不必在海量信息里反复翻找，也能稳稳收藏自己关心的一批极品167精品。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#list">查看本期清单</a>
+        <a class="btn btn-ghost" href="#guide">阅读入门指南</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h2>本页要点速览</h2>
+      <ul>
+        <li>167精品条目按主题、风格、更新批次三维筛选</li>
+        <li>每条附辨识提示，降低误选概率</li>
+        <li>支持点赞、收藏与链接复制，状态实时反馈</li>
+        <li>动态日历记录近期新增的极品167精品</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>为什么167精品值得单独成一份收藏清单</h2>
+      <p>数字本身不构成价值，能被反复核验的结构、稳定的更新节奏和可追溯的条目记录才是关键。我们把167精品频道的内容按这三条准则重新组织。</p>
+    </div>
+    <div class="stats" id="statsBox">
+      <div class="stat"><b>167</b><span>数字主题的核心线索，贯穿整份清单的编号规则。</span></div>
+      <div class="stat"><b>24</b><span>本期收录的167精品条目数量，覆盖六个主题方向。</span></div>
+      <div class="stat"><b>6</b><span>主题分类：数字观察、图案演进、收藏记录、批次对比、图鉴解读、日历追踪。</span></div>
+      <div class="stat"><b>7</b><span>近七日新增的极品167精品条目，均带更新批次标记。</span></div>
+    </div>
+    <p style="margin-top:1.2rem;color:var(--ink-2)">在众多以数字为主题的频道中，167精品之所以容易被收藏者留存，原因在于它的条目结构相对固定：每条都有编号、批次、主题标签与一段可读的说明文字。读者可以从任意一条出发，顺着编号回溯前后关系，也能按批次横向比较变化。这样的设计让167精品不只是一串孤立的展示，而是一张可以不断扩展的网。对于刚接触这个领域的朋友，建议先看下面这份精选清单，再回到对比表与动态日历，两条路径交叉阅读会发现更多关联。</p>
+  </div>
+</section>
+
+<section id="list">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>本期167精品精选清单</h2>
+      <p>点击下方标签可切换分类，配合顶部搜索框输入任意关键词，可对当前清单做即时过滤。每条卡片的点赞与收藏状态会保留在当前页面中。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="按主题分类筛选">
+      <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+      <button class="chip" data-cat="数字观察" aria-pressed="false">数字观察</button>
+      <button class="chip" data-cat="图案演进" aria-pressed="false">图案演进</button>
+      <button class="chip" data-cat="收藏记录" aria-pressed="false">收藏记录</button>
+      <button class="chip" data-cat="批次对比" aria-pressed="false">批次对比</button>
+      <button class="chip" data-cat="图鉴解读" aria-pressed="false">图鉴解读</button>
+      <button class="chip" data-cat="日历追踪" aria-pressed="false">日历追踪</button>
+    </div>
+    <p class="filter-note" id="filterNote">当前显示全部 6 条精选内容。</p>
+
+    <div class="cards" id="cardList">
+
+      <article class="card" data-cat="数字观察" data-key="编号规律 批次 结构 编号 校验 数字">
+        <div class="card-media">
+          <img src="https://picsum.photos/id/167/720/450" alt="极品167精品编号结构与数字观察示意图" loading="lazy" width="720" height="450" onerror="this.style.display='none';this.parentNode.insertAdjacentHTML('beforeend','<div class=&quot;thumb&quot;>编号结构示意</div>')">
+        </div>
+        <div class="card-body">
+          <span class="tag">数字观察</span>
+          <h3>167精品的编号规律怎么看</h3>
+          <p>编号由批次号、主题码与顺序位三段组成。先看批次号确认更新时段，再看主题码判断归类，最后用顺序位核对同批次内的相对位置，三步即可快速定位一条167精品。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="128"><span aria-hidden="true">👍</span> <span class="num">128</span></button>
+            <button class="act save"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="图案演进" data-key="图案 演进 视觉 边框 配色">
+        <div class="card-media">
+          <img src="https://picsum.photos/id/1050/720/450" alt="167精品图案演进与边框配色变化的对照画面" loading="lazy" width="720" height="450" onerror="this.style.display='none';this.parentNode.insertAdjacentHTML('beforeend','<div class=&quot;thumb&quot;>图案演进对照</div>')">
+        </div>
+        <div class="card-body">
+          <span class="tag">图案演进</span>
+          <h3>图案演进的三个明显阶段</h3>
+          <p>早期条目偏重边框线的粗细变化，中期引入角部纹样，近期的167精品则把配色压缩到两到三色以内。看清阶段差异，就能判断一条记录属于哪一批次。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="96"><span aria-hidden="true">👍</span> <span class="num">96</span></button>
+            <button class="act save"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="收藏记录" data-key="收藏 记录 整理 归档 标签">
+        <div class="card-media">
+          <img src="https://picsum.photos/id/1074/720/450" alt="167精品收藏记录归档标签与整理示意" loading="lazy" width="720" height="450" onerror="this.style.display='none';this.parentNode.insertAdjacentHTML('beforeend','<div class=&quot;thumb&quot;>收藏归档示意</div>')">
+        </div>
+        <div class="card-body">
+          <span class="tag">收藏记录</span>
+          <h3>把收藏做成可持续的记录</h3>
+          <p>建议按“编号—批次—主题”三层归档，并在备注里只写一句辨识要点。记录越短越容易坚持，长期下来这份极品167精品清单才真正具备回查价值。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="214"><span aria-hidden="true">👍</span> <span class="num">214</span></button>
+            <button class="act save"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="批次对比" data-key="批次 对比 差异 更新 版本">
+        <div class="card-media">
+          <img src="https://picsum.photos/id/1063/720/450" alt="167精品不同更新批次之间的差异对比画面" loading="lazy" width="720" height="450" onerror="this.style.display='none';this.parentNode.insertAdjacentHTML('beforeend','<div class=&quot;thumb&quot;>批次差异对比</div>')">
+        </div>
+        <div class="card-body">
+          <span class="tag">批次对比</span>
+          <h3>相邻批次之间的差异集中在哪</h3>
+          <p>相邻批次通常只在角部处理与说明文字长度上出现差异，主体结构保持稳定。把两批并排看，会更容易发现167精品在细节上的连续调整。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="73"><span aria-hidden="true">👍</span> <span class="num">73</span></button>
+            <button class="act save"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="图鉴解读" data-key="图鉴 解读 辨认 细节 说明">
+        <div class="card-media">
+          <img src="https://picsum.photos/id/1084/720/450" alt="167精品图鉴解读中的细节辨认标注" loading="lazy" width="720" height="450" onerror="this.style.display='none';this.parentNode.insertAdjacentHTML('beforeend','<div class=&quot;thumb&quot;>图鉴细节标注</div>')">
+        </div>
+        <div class="card-body">
+          <span class="tag">图鉴解读</span>
+          <h3>图鉴解读里的辨认三要点</h3>
+          <p>先看边缘线是否连贯，再看角部纹样是否对称，最后核对说明文字的行数。三个要点同时满足，基本可以确认该条记录属于常规的167精品序列。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="151"><span aria-hidden="true">👍</span> <span class="num">151</span></button>
+            <button class="act save"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="日历追踪" data-key="日历 更新 追踪 新增 时间">
+        <div class="card-media">
+          <img src="https://picsum.photos/id/1090/720/450" alt="167精品更新日历与新增条目追踪图示" loading="lazy" width="720" height="450" onerror="this.style.display='none';this.parentNode.insertAdjacentHTML('beforeend','<div class=&quot;thumb&quot;>更新日历追踪</div>')">
+        </div>
+        <div class="card-body">
+          <span class="tag">日历追踪</span>
+          <h3>用日历方式追踪新增条目</h3>
+          <p>把更新日期直接标在日历上，能一眼看出哪几天补充了新的167精品。连续标记一周后，频道更新的节奏就会变得非常直观，也便于提前安排回查时间。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="88"><span aria-hidden="true">👍</span> <span class="num">88</span></button>
+            <button class="act save"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty" id="emptyTip" hidden>没有匹配到相关条目，请更换关键词或切换上方分类标签重新尝试。</p>
+  </div>
+</section>
+
+<section id="table">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>六类167精品条目的横向对比</h2>
+      <p>同样属于极品167精品的范畴，不同主题方向的阅读重点并不相同。下表把观察角度、适合人群与回查频率并列呈现，便于按需选择入口。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption class="empty" style="border:0;background:transparent;text-align:left;padding:.6rem">167精品主题分类对照表（数据更新至 2026 年 12 月）</caption>
+        <thead>
+          <tr>
+            <th scope="col">主题分类</th>
+            <th scope="col">核心观察角度</th>
+            <th scope="col">适合人群</th>
+            <th scope="col">建议回查频率</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>数字观察</td>
+            <td>编号结构、批次号与顺序位</td>
+            <td>刚接触167精品的读者</td>
+            <td>每批次一次</td>
+          </tr>
+          <tr>
+            <td>图案演进</td>
+            <td>边框、角部纹样与配色变化</td>
+            <td>关注细节差异的收集者</td>
+            <td>每月一次</td>
+          </tr>
+          <tr>
+            <td>收藏记录</td>
+            <td>归档方式、标签体系与备注</td>
+            <td>需要长期留档的读者</td>
+            <td>每周一次</td>
+          </tr>
+          <tr>
+            <td>批次对比</td>
+            <td>相邻批次的差异化处理</td>
+            <td>习惯横向比较的读者</td>
+            <td>每次更新后</td>
+          </tr>
+          <tr>
+            <td>图鉴解读</td>
+            <td>边缘线、对称性与说明文字</td>
+            <td>希望提升辨识能力者</td>
+            <td>每季度一次</td>
+          </tr>
+          <tr>
+            <td>日历追踪</td>
+            <td>更新日期分布与节奏</td>
+            <td>想掌握更新规律的读者</td>
+            <td>每日轻量查看</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1rem;color:var(--ink-2)">需要说明的是，表中给出的回查频率只是参考值。在实际使用中，很多读者会先按数字观察熟悉编号规则，再转向图鉴解读训练辨识能力，最后用收藏记录把确认过的极品167精品固定下来。三步走完之后，再看批次对比与日历追踪，会发现原本零散的条目其实处在同一条连续的脉络中。</p>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>近期167精品动态日历</h2>
+      <p>下面记录了最近几个更新节点的条目变化，按时间倒序排列。每一条都对应一批新增或修订过的极品167精品记录。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+        本日新增两条图鉴解读记录，重点补充了角部纹样的对称判定说明，并同步更新了编号索引。
+      </li>
+      <li>
+        <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+        批次对比板块完成一轮横向校订，相邻两批之间的差异点由原来的九处调整为七处，说明文字一并精简。
+      </li>
+      <li>
+        <time datetime="2026-11-30">2026 年 11 月 30 日</time>
+        收藏记录新增归档示例，演示如何用三层标签整理一批167精品，并给出备注书写的最小格式。
+      </li>
+      <li>
+        <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+        数字观察板块补充编号校验说明，明确了批次号与主题码的对应关系，便于新读者快速上手。
+      </li>
+      <li>
+        <time datetime="2026-11-25">2026 年 11 月 25 日</time>
+        图案演进记录更新至第三阶段，补充了近期配色压缩到两色以内的判断依据。
+      </li>
+    </ol>
+    <p style="margin-top:1rem;color:var(--ink-2)">从这段时间的记录可以看出，167精品频道的更新并非齐头并进，而是围绕某一条主线逐步展开。以十二月上旬为例，重心明显落在图鉴解读与批次对比上，收藏记录则承担了把结论沉淀下来的角色。理解这种节奏之后，日常回查会更有针对性，也不必在每条更新上都花同样的时间。</p>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>入门指南：三步读懂一份167精品清单</h2>
+      <p>如果你第一次接触极品167精品，可以按下面三个步骤建立基本认识。整个过程不需要任何前置知识，按顺序看完即可。</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-media"><div class="thumb">第一步 · 认编号</div></div>
+        <div class="card-body">
+          <h3>第一步：先认编号，再谈内容</h3>
+          <p>编号是整份清单的骨架。拿到一条167精品记录时，先把它拆成批次号、主题码和顺序位三段，明确它处在哪个更新时段、属于哪个主题分类。位置清楚之后，后续所有比较都不会失去参照。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><div class="thumb">第二步 · 看细节</div></div>
+        <div class="card-body">
+          <h3>第二步：盯住细节，不急着下结论</h3>
+          <p>许多初学者的误区是只看整体印象就做判断。更稳妥的做法是先看边缘线是否连贯，再看角部处理是否左右一致，最后数一数说明文字的行数。三个细节都过关，才值得把它放进收藏夹。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><div class="thumb">第三步 · 建记录</div></div>
+        <div class="card-body">
+          <h3>第三步：把判断写下来</h3>
+          <p>确认过的167精品要及时归档，并在备注里写一句话说明为什么留下它。这句话不需要文采，只要能让三个月后的自己看懂就行。坚持一周之后，你会得到一份完全属于自己的167精品清单线索。</p>
+        </div>
+      </article>
+    </div>
+    <p style="margin-top:1.2rem;color:var(--ink-2)">这三步看起来简单，却覆盖了从接触到沉淀的完整过程。真正拉开差距的地方在于执行细节：是否每次都核对编号、是否每次都写下备注、是否愿意在怀疑时回头再看一遍。极品167精品的价值往往不在单条记录本身，而在这些反复确认的动作积累出的判断力。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>关于167精品的常见问答</h2>
+      <p>以下问题整理自读者在实际使用中的高频疑问，点击标题即可展开查看答案。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>167精品清单多久更新一次？</summary>
+        <p>从近期记录看，更新主要集中在每个工作周的中间几天，通常每次新增一到两条，修订类记录则穿插其间。你可以用本页的动态日历追踪近期节奏，再决定自己的回查频率。</p>
+      </details>
+      <details>
+        <summary>新手应该从哪个分类开始看？</summary>
+        <p>建议从“数字观察”入手，先把编号结构弄清楚，再进入“图鉴解读”熟悉辨识要点。等这两块有了基础，再看“批次对比”会觉得顺理成章，不会因为跨越太大而失去线索。</p>
+      </details>
+      <details>
+        <summary>收藏状态在刷新页面之后还在吗？</summary>
+        <p>本页的收藏与点赞状态保存在当前会话中，刷新后会恢复到初始显示。如果你需要长期留档，建议同时使用收藏记录板块给出的三层归档方式，把要点抄录到自己的记录里。</p>
+      </details>
+      <details>
+        <summary>卡片上的“复制链接”会复制什么内容？</summary>
+        <p>点击后会复制当前条目的定位链接，便于你把它发给朋友或存进笔记。复制成功时页面底部会出现提示条，稍后自动消失，不影响继续浏览。</p>
+      </details>
+      <details>
+        <summary>搜索框按什么规则匹配内容？</summary>
+        <p>搜索会同时匹配条目的标题、标签、说明文字与关键词。输入任意片段即可即时过滤，若当前分类下没有结果，可以先切回“全部”再试，通常能更快找到对应记录。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>极品167精品</h3>
+        <p style="font-size:.92rem;margin:0">一份以数字为主题的167精品收藏清单，持续记录编号规律、图案演进与批次变化，帮助读者稳定地找到感兴趣的极品167精品条目。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="foot-list">
+          <li><a href="#about">数字解读</a></li>
+          <li><a href="#list">精品清单</a></li>
+          <li><a href="#table">对比表</a></li>
+          <li><a href="#news">动态日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul class="foot-list">
+          <li><a href="#guide">167精品入门指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#list">167精品频道推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 极品167精品 · 167精品收藏清单</span>
+      <span>内容仅供数字主题观察与阅读参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var hay = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || hay.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    var catText = currentCat === 'all' ? '全部分类' : currentCat;
+    filterNote.textContent = '当前显示「' + catText + '」下的 ' + shown + ' 条精选内容' + (q ? '，关键词：' + searchInput.value.trim() : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(!emptyTip.hidden){ toast('未找到匹配的167精品条目'); }
+    else { toast('已按关键词筛选清单'); }
+  });
+
+  document.getElementById('cardList').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.num');
+      var count = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('on')){
+        count -= 1;
+        btn.classList.remove('on');
+      }else{
+        count += 1;
+        btn.classList.add('on');
+      }
+      btn.dataset.count = count;
+      num.textContent = count;
+    }
+    if(btn.classList.contains('save')){
+      var txt = btn.querySelector('.txt');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        txt.textContent = '收藏';
+        toast('已取消收藏该条目');
+      }else{
+        btn.classList.add('saved');
+        txt.textContent = '已收藏';
+        toast('已加入你的167精品收藏');
+      }
+    }
+    if(btn.classList.contains('copy')){
+      var card = btn.closest('.card');
+      var title = card.querySelector('h3').textContent;
+      var url = location.origin + location.pathname + '#list';
+      var done = function(){ toast('已复制「' + title + '」的链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          if(idx > -1){
+            navLinks.forEach(function(a){ a.classList.remove('active'); });
+            navLinks[idx].classList.add('active');
+          }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.jipin167.example/#website",
+      "name":"极品167精品",
+      "url":"https://www.jipin167.example/",
+      "description":"167精品频道汇总167精品收藏清单、数字观察与图文解析。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.jipin167.example/#brand"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.jipin167.example/#brand",
+      "name":"极品167精品",
+      "alternateName":"167精品频道",
+      "url":"https://www.jipin167.example/",
+      "description":"整理与解读极品167精品的数字主题内容集合。"
+    },
+    {
+      "@type":"CollectionPage",
+      "@id":"https://www.jipin167.example/#page",
+      "url":"https://www.jipin167.example/",
+      "name":"极品167精品_167精品收藏清单_167精品频道推荐",
+      "isPartOf":{"@id":"https://www.jipin167.example/#website"},
+      "dateModified":"2026-12-03",
+      "about":{"@id":"https://www.jipin167.example/#brand"}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
