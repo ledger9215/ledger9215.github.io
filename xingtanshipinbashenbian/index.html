@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杏坛视频_杏坛视频高清观看_杏坛本地视频平台</title>
+<meta name="description" content="杏坛视频是面向本地生活的原创视频平台，提供杏坛视频高清观看、社区影像记录、城市影像档案与创作者扶持服务。">
+<meta name="keywords" content="杏坛视频,杏坛视频高清观看,杏坛本地视频平台,社区影像记录">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="canonical" href="https://www.xingtan-video.example/">
+<meta property="og:title" content="杏坛视频_杏坛视频高清观看_杏坛本地视频平台">
+<meta property="og:description" content="杏坛视频提供本地原创影像、高清观看体验与创作者孵化服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "杏坛视频",
+  "url": "https://www.xingtan-video.example/",
+  "description": "杏坛视频是面向本地生活的原创视频平台。",
+  "foundingDate": "2018-06-15",
+  "address": {"@type": "PostalAddress", "addressLocality": "杏坛", "addressCountry": "CN"},
+  "sameAs": ["https://weibo.example/xingtanshipin"]
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#1b6b6a;
+  --brand-3:#2fa39c;
+  --accent:#e8a33d;
+  --accent-2:#f7c873;
+  --bg:#f4f7f7;
+  --surface:#ffffff;
+  --surface-2:#eef4f4;
+  --ink:#132323;
+  --ink-2:#3c5151;
+  --ink-3:#66797a;
+  --line:#d7e3e3;
+  --ok:#2f7d4f;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(15,61,62,.10);
+  --shadow-lg:0 18px 48px rgba(15,61,62,.16);
+  --maxw:1180px;
+  --fs:clamp(15px,0.95rem + 0.15vw,17px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-size:var(--fs);line-height:1.75;color:var(--ink);
+  background:var(--bg);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--accent-2);color:var(--ink)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1.05rem + 1.1vw,2rem)}
+h3{font-size:clamp(1.08rem,.98rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== 顶部进度与导航 ===== */
+.scroll-bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand-3),var(--accent));z-index:120;transition:width .12s linear}
+.site-header{position:sticky;top:0;z-index:100;background:rgba(244,247,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand);text-decoration:none;flex:0 0 auto}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;display:grid;place-items:center;font-size:1rem;box-shadow:var(--shadow)}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-3);letter-spacing:2px;line-height:1}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.55rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500}
+.nav a:hover{background:var(--surface-2);color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--brand)}
+.nav-toggle .bars{display:block;width:20px;height:2px;background:currentColor;position:relative}
+.nav-toggle .bars::before,.nav-toggle .bars::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;transition:transform .2s}
+.nav-toggle .bars::before{top:-6px}
+.nav-toggle .bars::after{top:6px}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;color:#eaf5f4;
+  background:
+    radial-gradient(900px 500px at 82% 12%,rgba(47,163,156,.42),transparent 62%),
+    radial-gradient(700px 460px at 6% 88%,rgba(232,163,61,.28),transparent 60%),
+    linear-gradient(150deg,#0b2d2e 0%,#0f3d3e 46%,#14504f 100%);
+}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:52px 52px;opacity:.5;pointer-events:none}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2.6rem,5vw,4.4rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#d6f0ec;padding:.32rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;margin-bottom:1.1rem}
+.eyebrow b{color:var(--accent-2)}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.6vw,3.05rem);color:#fff;letter-spacing:.5px;margin-bottom:.75rem}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero-lead{font-size:clamp(1rem,.95rem + .3vw,1.12rem);color:#cfe6e4;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.4rem;border-radius:11px;font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;text-decoration:none}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2a2000;box-shadow:0 10px 24px rgba(232,163,61,.32)}
+.btn-primary:hover{background:var(--accent-2);color:#2a2000}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf5f4;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;max-width:30rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.8rem .9rem}
+.hero-stats strong{display:block;font-size:clamp(1.15rem,1rem + .8vw,1.55rem);color:#fff;line-height:1.25}
+.hero-stats span{font-size:.8rem;color:#b9d6d4}
+.hero-media{position:relative}
+.hero-media img{width:100%;border-radius:18px;border:1px solid rgba(255,255,255,.2);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;left:-.6rem;bottom:-1rem;background:var(--surface);color:var(--ink);border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:.65rem;font-size:.85rem;max-width:16rem}
+.hero-badge b{color:var(--brand);display:block;font-size:.95rem}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:var(--brand-3);box-shadow:0 0 0 4px rgba(47,163,156,.18);flex:0 0 auto}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-3);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+.sec-head h2{color:var(--brand)}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:var(--surface)}
+
+/* ===== 数据条 ===== */
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.metric{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+.metric:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.metric strong{display:block;font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);color:var(--brand);line-height:1.2}
+.metric span{font-size:.86rem;color:var(--ink-3)}
+
+/* ===== 能力卡片 ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:var(--surface-2)}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;color:var(--brand);font-size:1.06rem}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);background:var(--surface-2);border:1px solid var(--line);padding:.16rem .6rem;border-radius:999px;letter-spacing:.4px}
+.tag.warm{color:#7a4a00;background:#fdf3e2;border-color:#f0d9b0}
+
+/* ===== 筛选 + 列表 ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{background:var(--surface);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.searchbox{display:flex;align-items:center;gap:.5rem;background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:.4rem .7rem;min-width:min(100%,260px)}
+.searchbox input{border:0;background:transparent;font:inherit;font-size:.92rem;padding:.25rem;flex:1;min-width:0;color:var(--ink)}
+.searchbox input:focus{outline:none}
+.searchbox .hint{font-size:.78rem;color:var(--ink-3)}
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.vcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.vcard:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.vcard .thumb{position:relative;aspect-ratio:16/9;background:var(--surface-2);overflow:hidden}
+.vcard .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.vcard:hover .thumb img{transform:scale(1.05)}
+.vcard .dur{position:absolute;right:.6rem;bottom:.6rem;background:rgba(11,45,46,.82);color:#eaf5f4;font-size:.75rem;padding:.12rem .5rem;border-radius:6px;letter-spacing:.3px}
+.vcard .body{padding:.95rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.vcard h3{font-size:1rem;margin:0;color:var(--ink);line-height:1.42}
+.vcard p{margin:0;font-size:.88rem;color:var(--ink-3)}
+.vcard .meta{display:flex;align-items:center;gap:.6rem;margin-top:.35rem;font-size:.82rem;color:var(--ink-3);flex-wrap:wrap}
+.act{display:inline-flex;align-items:center;gap:.32rem;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:.22rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.act:hover{border-color:var(--brand-3);color:var(--brand)}
+.act[data-on="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act.warm[data-on="true"]{background:var(--accent);color:#2a2000;border-color:var(--accent)}
+.empty{padding:2.2rem 1rem;text-align:center;color:var(--ink-3);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-3),var(--accent-2))}
+.timeline li{position:relative;padding:0 0 1.5rem .9rem}
+.timeline li::before{content:"";position:absolute;left:-1.62rem;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--brand-3)}
+.timeline b{display:block;color:var(--brand);font-size:.95rem}
+.timeline span{color:var(--ink-3);font-size:.85rem}
+.timeline p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.15rem .2rem;transition:border-color .2s,box-shadow .2s}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;padding:.85rem 1rem;font-weight:600;color:var(--brand);display:flex;align-items:center;gap:.7rem;border-radius:11px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:var(--surface-2);color:var(--brand);display:grid;place-items:center;font-weight:700;transition:transform .2s,background .2s;font-size:.95rem}
+details[open] summary::before{content:"−";background:var(--brand);color:#fff}
+summary:hover{background:var(--surface-2)}
+details .ans{padding:0 1rem 1rem 2.95rem;color:var(--ink-2);font-size:.94rem}
+details .ans p{margin:0}
+
+/* ===== 合作/表单 ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(1.2rem,2vw,1.8rem);box-shadow:var(--shadow)}
+.field{display:grid;gap:.35rem;margin-bottom:.9rem}
+.field label{font-size:.86rem;font-weight:600;color:var(--ink-2)}
+.field input,.field select,.field textarea{font:inherit;font-size:.93rem;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;background:#fbfdfd;color:var(--ink);width:100%}
+.field textarea{min-height:96px;resize:vertical}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:var(--brand-3)}
+.form-note{font-size:.8rem;color:var(--ink-3);margin:0 0 .9rem}
+
+/* ===== 页脚 ===== */
+footer{background:linear-gradient(160deg,#0b2d2e,#0f3d3e 55%,#124646);color:#c3dedc;padding:clamp(2.4rem,4vw,3.4rem) 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#c3dedc;font-size:.9rem}
+footer a:hover{color:var(--accent-2)}
+.foot-brand p{font-size:.9rem;color:#a9c9c7;max-width:26rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9dbdbb}
+
+/* ===== 浮层与工具 ===== */
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:var(--brand);color:#fff;padding:.7rem 1.1rem;border-radius:11px;font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;max-width:min(92vw,26rem);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--brand);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s,background .2s;z-index:150}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+.modal{position:fixed;inset:0;background:rgba(11,45,46,.55);display:grid;place-items:center;padding:1rem;z-index:180;opacity:0;pointer-events:none;transition:opacity .22s}
+.modal.show{opacity:1;pointer-events:auto}
+.modal .box{background:var(--surface);border-radius:16px;padding:1.5rem 1.5rem 1.3rem;width:min(100%,30rem);box-shadow:var(--shadow-lg);transform:translateY(12px);transition:transform .22s}
+.modal.show .box{transform:none}
+.modal .box h3{color:var(--brand);margin-bottom:.5rem}
+.modal .box p{color:var(--ink-2);font-size:.93rem}
+.modal-close{float:right;background:var(--surface-2);border:1px solid var(--line);border-radius:9px;width:32px;height:32px;cursor:pointer;color:var(--ink-2);font-size:1rem;line-height:1}
+.modal-close:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .hero-media img{aspect-ratio:16/9}
+  .grid-3,.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-grid;place-items:center}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.5rem .8rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.72rem .8rem}
+  .header-in{position:relative}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%}
+  .grid-3,.video-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .searchbox{min-width:100%}
+}
+@media (max-width:420px){
+  .metrics{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="杏坛视频 首页">
+      <span class="logo-mark" aria-hidden="true">杏</span>
+      <span>杏坛视频<small>XINGTAN VIDEO</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false" aria-label="展开或收起导航菜单">
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" data-nav>平台定位</a></li>
+        <li><a href="#works" data-nav>精选片库</a></li>
+        <li><a href="#craft" data-nav>影像工艺</a></li>
+        <li><a href="#story" data-nav>城市影像志</a></li>
+        <li><a href="#coop" data-nav>创作者合作</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow">本地影像 · 原创出品 · 高清呈现 <b>2026 新版</b></span>
+        <h1 id="heroTitle">杏坛视频：把身边的街巷与人事，<em>拍成全城可看的高清影像</em></h1>
+        <p class="hero-lead">杏坛视频是一个扎根地方的原创视频平台。我们以杏坛视频高清观看为核心体验，围绕社区影像记录、城市影像档案与创作者孵化三条主线，持续输出纪录片、生活短片、手艺访谈与节庆影像，让本地故事被更清楚地看见。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览精选片库</a>
+          <a class="btn btn-ghost" href="#coop">提交创作计划</a>
+        </div>
+        <div class="hero-stats" aria-label="平台数据概览">
+          <div><strong>1680+</strong><span>原创成片</span></div>
+          <div><strong>420</strong><span>合作创作者</span></div>
+          <div><strong>96万</strong><span>月度观看人次</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=70" alt="摄影师手持稳定器在杏坛老街拍摄杏坛视频素材的场景" width="1000" height="750" loading="eager">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          <span><b>每日更新</b>杏坛视频本地片单，上午十点前上线</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 平台定位 ============ -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Positioning</span>
+        <h2 id="introTitle">一个以本地为根的杏坛视频平台</h2>
+        <p>我们相信影像的价值来自具体的人和具体的地点。杏坛视频不做泛泛的内容堆叠，而是把镜头对准一座城的水道、桥头、厂房、旧书店和清晨的菜市。平台成立以来，团队累计走访两百多个社区与村落，形成了稳定的拍摄流程与审片标准，也让杏坛视频高清观看成为许多本地观众每周固定的习惯。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="杏坛视频团队在放映室核对纪录片剪辑版本的工作画面" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">原创出品</span>
+            <h3>自采自拍的原创片单</h3>
+            <p>每部作品由平台编导与在地创作者共同完成，从选题会到成片复核不少于三轮。原创片单覆盖人物、城市、手艺与节庆四个方向，保证杏坛视频的每一帧都有可查的拍摄记录。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="创作者在窗边使用剪辑软件处理杏坛视频高清素材" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">社区影像记录</span>
+            <h3>居民自己讲述的社区史</h3>
+            <p>我们向社区开放拍摄名额，由居民讲述自家楼下的三十年前后。团队负责收音、调色与字幕，让朴素的口述也拥有干净的画面和清楚的声音，成为可长期保存的社区记忆。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=70" alt="城市档案架上排列的杏坛视频历史素材硬盘与标签" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">城市影像档案</span>
+            <h3>可检索的地方影像库</h3>
+            <p>所有素材按年份、街区、主题三重标注归档，研究者、媒体与学校可申请调阅。档案库同时承担修复老录像的工作，把模糊的家庭影像转成清晰的数字版本。</p>
+          </div>
+        </article>
+      </div>
+      <div class="metrics" aria-label="成果指标">
+        <div class="metric"><strong>3 轮</strong><span>成片复核流程</span></div>
+        <div class="metric"><strong>214 个</strong><span>走访社区与村落</span></div>
+        <div class="metric"><strong>4 条</strong><span>原创片单方向</span></div>
+        <div class="metric"><strong>72 小时</strong><span>新片平均上线周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 精选片库（筛选） ============ -->
+  <section id="works" class="alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Library</span>
+        <h2 id="worksTitle">精选片库：可按主题筛选的杏坛视频</h2>
+        <p>片库每周更新，支持按主题标签快速筛选，也可通过下方搜索框检索片名、导演与拍摄地。所有条目均标注时长与出品年份，方便安排观看顺序。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按主题筛选片库">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="doc" aria-pressed="false">纪录片</button>
+          <button class="chip" data-filter="life" aria-pressed="false">生活短片</button>
+          <button class="chip" data-filter="craft" aria-pressed="false">手艺访谈</button>
+          <button class="chip" data-filter="fest" aria-pressed="false">节庆影像</button>
+        </div>
+        <div class="searchbox">
+          <label class="sr-only" for="workSearch">搜索片库内容</label>
+          <input id="workSearch" type="search" placeholder="搜索片名、导演或拍摄地" autocomplete="off">
+          <span class="hint" id="searchHint" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="vcard" data-cat="doc" data-key="水岸人家 林知远 纪录片 桥头镇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="晨曦中的水乡河道，纪录片《水岸人家》的杏坛视频开场镜头" width="800" height="450" loading="lazy">
+            <span class="dur">32:18</span>
+          </div>
+          <div class="body">
+            <span class="tag">纪录片</span>
+            <h3>水岸人家</h3>
+            <p>跟拍桥头镇三户人家在河道整治前后的四季生活，记录人与水重新相处的方式。</p>
+            <div class="meta">
+              <span>林知远 · 2026</span>
+              <button class="act" data-like data-count="128" data-label="点赞"><span aria-hidden="true">♡</span> <span class="n">128</span></button>
+              <button class="act warm" data-fav data-label="收藏"><span aria-hidden="true">★</span> <span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="life" data-key="早市十分钟 周柏年 生活短片 杏坛老街">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="杏坛老街清晨摊位上的时令蔬菜，生活短片《早市十分钟》的画面" width="800" height="450" loading="lazy">
+            <span class="dur">09:42</span>
+          </div>
+          <div class="body">
+            <span class="tag">生活短片</span>
+            <h3>早市十分钟</h3>
+            <p>用一镜到底的移动镜头穿过老街早市，从五点半的摊位摆放到七点的第一声叫卖。</p>
+            <div class="meta">
+              <span>周柏年 · 2026</span>
+              <button class="act" data-like data-count="96" data-label="点赞"><span aria-hidden="true">♡</span> <span class="n">96</span></button>
+              <button class="act warm" data-fav data-label="收藏"><span aria-hidden="true">★</span> <span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="craft" data-key="竹骨 何砚秋 手艺访谈 竹编">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="竹编师傅在工作台上编织骨架，手艺访谈《竹骨》的杏坛视频近景" width="800" height="450" loading="lazy">
+            <span class="dur">24:05</span>
+          </div>
+          <div class="body">
+            <span class="tag">手艺访谈</span>
+            <h3>竹骨</h3>
+            <p>与竹编师傅对谈四十分钟，从选料到劈篾，再到一双手的记忆如何传给下一代。</p>
+            <div class="meta">
+              <span>何砚秋 · 2025</span>
+              <button class="act" data-like data-count="154" data-label="点赞"><span aria-hidden="true">♡</span> <span class="n">154</span></button>
+              <button class="act warm" data-fav data-label="收藏"><span aria-hidden="true">★</span> <span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="fest" data-key="灯下 许南星 节庆影像 七夕 河灯">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="夜色中河面漂浮的灯笼，节庆影像《灯下》的杏坛视频画面" width="800" height="450" loading="lazy">
+            <span class="dur">15:30</span>
+          </div>
+          <div class="body">
+            <span class="tag">节庆影像</span>
+            <h3>灯下</h3>
+            <p>沿河岸记录一场地方节庆的准备过程，从扎灯、试灯到入夜后的一场巡游。</p>
+            <div class="meta">
+              <span>许南星 · 2025</span>
+              <button class="act" data-like data-count="211" data-label="点赞"><span aria-hidden="true">♡</span> <span class="n">211</span></button>
+              <button class="act warm" data-fav data-label="收藏"><span aria-hidden="true">★</span> <span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="doc" data-key="旧厂三号 秦亦舟 纪录片 工业 厂区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=70" alt="旧厂区车间内景，纪录片《旧厂三号》的杏坛视频拍摄画面" width="800" height="450" loading="lazy">
+            <span class="dur">41:12</span>
+          </div>
+          <div class="body">
+            <span class="tag">纪录片</span>
+            <h3>旧厂三号</h3>
+            <p>三座老车间、两代工人，讲述一条生产线关停与重启之间的十年。</p>
+            <div class="meta">
+              <span>秦亦舟 · 2024</span>
+              <button class="act" data-like data-count="173" data-label="点赞"><span aria-hidden="true">♡</span> <span class="n">173</span></button>
+              <button class="act warm" data-fav data-label="收藏"><span aria-hidden="true">★</span> <span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="life" data-key="阳台向西 苏见白 生活短片 黄昏 天台">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="黄昏时分的城市天台与远处天际线，生活短片《阳台向西》画面" width="800" height="450" loading="lazy">
+            <span class="dur">12:08</span>
+          </div>
+          <div class="body">
+            <span class="tag">生活短片</span>
+            <h3>阳台向西</h3>
+            <p>固定机位拍摄一个阳台的三十个黄昏，把日常光线变化剪成一段安静的影像日记。</p>
+            <div class="meta">
+              <span>苏见白 · 2026</span>
+              <button class="act" data-like data-count="87" data-label="点赞"><span aria-hidden="true">♡</span> <span class="n">87</span></button>
+              <button class="act warm" data-fav data-label="收藏"><span aria-hidden="true">★</span> <span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState" hidden>没有找到匹配的杏坛视频条目，试试更换关键词或切换主题标签。</div>
+    </div>
+  </section>
+
+  <!-- ============ 影像工艺 ============ -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Craft</span>
+        <h2 id="craftTitle">影像工艺：让杏坛视频高清观看有底气</h2>
+        <p>高清不是把分辨率调高就算完成。从前期录制规格、剪辑节奏到音频处理与字幕排版，我们逐项设定标准，并在成片发布前统一复核，确保观众在不同屏幕上都能获得稳定的观看体验。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=70" alt="影视级摄影机与镜头组，用于杏坛视频高清观看的素材采集" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">采集</span>
+            <h3>前期与素材管理</h3>
+            <p>外拍统一采用 4K 记录、双机位备份，现场同步录音并保留打板声。素材当日导入归档，按街区与年份双标注，避免素材丢失与版本混乱。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=70" alt="剪辑调色台前的双屏工作区，处理杏坛视频成片" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">后期</span>
+            <h3>剪辑、调色与统一风格</h3>
+            <p>每部片子至少三轮剪辑，先解决叙事顺序再处理节奏。调色保留本地光线的真实感，避免过度风格化，让人物肤色与街道质感自然可信。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=70" alt="录音棚内调整人声轨道的近景，用于杏坛视频音频处理" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">声音</span>
+            <h3>人声优先的音频处理</h3>
+            <p>方言访谈保留原声并统一响度，背景音乐退到不干扰理解的位置。字幕逐字校对，生僻地名与人名加注读音说明，让不同年龄的观众都能听清看懂。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 城市影像志（时间线） ============ -->
+  <section id="story" class="alt" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Archive</span>
+        <h2 id="storyTitle">城市影像志：一条持续八年的记录线</h2>
+        <p>杏坛视频的档案工作从一次社区放映开始，逐步成长为可检索的地方影像库。下面这条时间线整理了近年几个关键节点，也说明我们如何把零散的拍摄变成可持续的城市记忆。</p>
+      </div>
+      <div class="split">
+        <ol class="timeline">
+          <li>
+            <b>2018 · 第一场露天放映</b>
+            <span>桥头广场</span>
+            <p>团队用一台投影仪在广场放映社区街拍短片，居民当场提出下一批选题，由此建立杏坛视频最早一批本地观众。</p>
+          </li>
+          <li>
+            <b>2020 · 影像档案库上线</b>
+            <span>初版检索系统</span>
+            <p>完成首批一千条素材的编目与备份，实现按年份、街区与主题三个维度检索，向学校与研究者开放调阅申请。</p>
+          </li>
+          <li>
+            <b>2022 · 家庭录像修复计划</b>
+            <span>老录像数字化</span>
+            <p>启动老录像带与家庭相机的数字化修复，帮助居民把模糊的旧影像转成清晰数字版本，并附年份与地点标注。</p>
+          </li>
+          <li>
+            <b>2024 · 创作者孵化营地</b>
+            <span>连续四季开营</span>
+            <p>为本地创作者提供设备、剪辑补贴与导师陪跑，累计输出一百三十余部新人作品，形成稳定的社区影像记录队伍。</p>
+          </li>
+          <li>
+            <b>2026 · 高清片单全面改版</b>
+            <span>多屏适配</span>
+            <p>片库完成画质与字幕重制，按移动端与电视端分别优化，杏坛视频高清观看在不同设备上保持一致的观感。</p>
+          </li>
+        </ol>
+        <div class="panel">
+          <h3 style="color:var(--brand)">档案调阅与开放说明</h3>
+          <p style="color:var(--ink-2);font-size:.94rem">档案库面向三类用户开放：教育与研究机构可申请非商业调阅；本地媒体可申请报道授权；居民可查询涉及自家街区或家庭内容的相关素材。所有申请在五个工作日内答复，商用需另行签署授权文件。</p>
+          <p style="color:var(--ink-2);font-size:.94rem">调阅方式分为线上预览与线下阅览两种。线上预览提供带水印的低分辨率版本，线下阅览可查看完整素材并标注时间码。为保护受访者，涉及个人隐私的段落会在审阅后做处理或删除。</p>
+          <button class="btn btn-primary" id="openAuthor">查看档案管理员信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 创作者合作 ============ -->
+  <section id="coop" aria-labelledby="coopTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Creators</span>
+        <h2 id="coopTitle">创作者合作：把选题变成可发布的成片</h2>
+        <p>如果你是本地拍摄爱好者、独立导演或社区记录者，可以直接提交创作计划。我们提供设备借用、剪辑支持与发布排期，并根据成片质量与合作深度提供分级扶持。</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:1.6rem">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=70" alt="两名创作者在户外讨论杏坛视频的拍摄分镜方案" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">入门计划</span>
+            <h3>新锐扶持</h3>
+            <p>面向首次提交作品的创作者，提供设备借用、剪辑软件支持与一次导师看片会，帮助完成第一部可发布的成片。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=800&q=70" alt="剪辑师在后期机房对齐时间线，杏坛视频合作项目场景" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">进阶计划</span>
+            <h3>项目共创</h3>
+            <p>由平台编导与创作者共同立项，明确拍摄周期与交付标准，成片进入精选片库并参与年度展映。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="小型放映现场观众观看杏坛视频作品，用于说明长期驻留合作" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">长期合作</span>
+            <h3>驻留创作</h3>
+            <p>面向稳定输出的创作者，提供年度选题包、设备常驻与分账机制，共同维护本地影像的持续更新。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3 style="color:var(--brand)">提交合作意向</h3>
+          <p class="form-note">请填写基本信息与简要选题说明，我们将在三个工作日内回复。所有信息仅用于合作沟通。</p>
+          <form id="coopForm" novalidate>
+            <div class="field">
+              <label for="fName">称呼</label>
+              <input id="fName" name="name" type="text" placeholder="请输入您的称呼" required>
+            </div>
+            <div class="field">
+              <label for="fType">合作类型</label>
+              <select id="fType" name="type">
+                <option value="新锐扶持">新锐扶持</option>
+                <option value="项目共创">项目共创</option>
+                <option value="驻留创作">驻留创作</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fTopic">选题说明</label>
+              <textarea id="fTopic" name="topic" placeholder="简要说明拍摄对象、地点与预计时长" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交意向</button>
+          </form>
+        </div>
+        <div class="panel">
+          <h3 style="color:var(--brand)">发布节奏与验收标准</h3>
+          <p style="color:var(--ink-2);font-size:.94rem">每个合作项目在立项时确认三件事：拍摄周期、成片时长与交付格式。周期一般不超过八周，成片时长建议控制在十分钟至三十分钟之间，交付格式为横竖双版，便于在不同终端观看。</p>
+          <p style="color:var(--ink-2);font-size:.94rem">验收从四个方面评分：叙事是否清楚、画面是否稳定、声音是否可辨、字幕是否准确。四项均达标的作品进入精选片库；单项未达标时，平台会给出具体修改建议并在两周内安排一次复审。</p>
+          <p style="color:var(--ink-2);font-size:.94rem">值得强调的是，杏坛视频更看重内容的在地性与真实性。我们鼓励创作者多花时间在拍摄对象身边，而不是依赖素材拼接，让每一部作品都能经得起本地观众的检验。</p>
+          <ul style="margin:.5rem 0 0;padding-left:1.2rem;color:var(--ink-2);font-size:.93rem">
+            <li>设备借用与保险由平台统一安排</li>
+            <li>成片署名遵循创作者与平台双署名</li>
+            <li>年度展映优先邀请合作创作者参与现场交流</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">关于杏坛视频的常见问题</h2>
+        <p>以下问题汇总自观众与创作者的常见咨询，若仍有疑问，可通过页脚的邮箱与我们联系，我们会在两个工作日内答复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>杏坛视频的内容更新频率如何？</summary>
+          <div class="ans"><p>片库保持每周至少三条更新，通常集中在周二、周四与周六上午十点前上线。节庆与大型活动期间会增加特别片单，届时会在首页与导航栏提前预告。</p></div>
+        </details>
+        <details>
+          <summary>如何申请调阅城市影像档案？</summary>
+          <div class="ans"><p>可在本页档案说明区提交申请，注明使用目的、所需拍摄地与年份范围。教育与研究机构可申请非商业调阅，商用途需签署授权文件，答复时间一般为五个工作日。</p></div>
+        </details>
+        <details>
+          <summary>创作者提交的作品需要满足什么格式要求？</summary>
+          <div class="ans"><p>建议交付横版与竖版两套成片，分辨率不低于 1080p，音频单独提交一份无损轨道，字幕文件采用通用文本格式并附时间码。若暂无竖版版本，平台可协助完成适配。</p></div>
+        </details>
+        <details>
+          <summary>杏坛视频高清观看对设备有什么要求？</summary>
+          <div class="ans"><p>片库已完成多屏适配，普通笔记本、手机与电视端均可正常播放。播放时会根据网络状况自动选择清晰度，弱网环境下的观看体验也做了针对性优化。</p></div>
+        </details>
+        <details>
+          <summary>如果希望合作拍摄本地主题，应该从哪一步开始？</summary>
+          <div class="ans"><p>先填写合作意向表单，说明拍摄对象与地点。平台会在三个工作日内安排一次线上沟通，确认选题方向后再决定进入新锐扶持、项目共创还是驻留创作。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>杏坛视频</h3>
+        <p>扎根地方的原创视频平台，持续记录社区与城市的变化。我们相信，真实的影像值得被保存，也值得被清楚地看见。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#intro">平台定位</a></li>
+          <li><a href="#works">精选片库</a></li>
+          <li><a href="#story">城市影像志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#coop">创作者合作</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:hello@xingtan-video.example">hello@xingtan-video.example</a></li>
+          <li><a href="tel:+8600000000000">400-000-0000</a></li>
+          <li><a href="#story">档案调阅申请</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 杏坛视频 · 本地原创影像平台</span>
+      <span>本站内容为示例展示，更新时间 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="box">
+    <button class="modal-close" id="closeAuthor" aria-label="关闭窗口">×</button>
+    <h3 id="authorTitle">档案管理员 · 沈予安</h3>
+    <p>负责杏坛视频影像档案的编目、修复与调阅对接，从业七年，参与过家庭录像修复与老厂区口述史项目。</p>
+    <p>联系方式：archive@xingtan-video.example；调阅申请请注明使用目的与时间范围，五个工作日内答复。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 移动端导航折叠 ===== */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ===== 滚动进度 + 当前导航高亮 + 回到顶部 ===== */
+  var scrollBar = document.getElementById('scrollBar');
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    var ratio = max > 0 ? window.scrollY / max : 0;
+    scrollBar.style.width = (ratio * 100).toFixed(2) + '%';
+    toTop.classList.toggle('show', window.scrollY > 480);
+
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.getBoundingClientRect().top <= 140) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ===== Toast ===== */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ===== 片库筛选 + 搜索 ===== */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.vcard'));
+  var searchInput = document.getElementById('workSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var key = (card.dataset.key || '') + ' ' + card.textContent;
+      var qOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.hidden = shown > 0;
+    searchHint.textContent = q ? ('匹配 ' + shown + ' 条') : '';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 140);
+  });
+
+  /* ===== 点赞 / 收藏 ===== */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      var n = parseInt(btn.dataset.count, 10);
+      var numEl = btn.querySelector('.n');
+      if(on){
+        n -= 1;
+        btn.setAttribute('data-on','false');
+        btn.querySelector('span[aria-hidden]').textContent = '♡';
+      } else {
+        n += 1;
+        btn.setAttribute('data-on','true');
+        btn.querySelector('span[aria-hidden]').textContent = '♥';
+      }
+      btn.dataset.count = n;
+      numEl.textContent = n;
+      btn.setAttribute('aria-label', (on ? '取消点赞，当前 ' : '点赞，当前 ') + n);
+    });
+  });
+
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      var t = btn.querySelector('.t');
+      if(on){
+        btn.setAttribute('data-on','false');
+        t.textContent = '收藏';
+        showToast('已取消收藏该片单');
+      } else {
+        btn.setAttribute('data-on','true');
+        t.textContent = '已收藏';
+        showToast('已加入收藏，稍后可在个人片单查看');
+      }
+    });
+  });
+
+  /* ===== 合作表单 ===== */
+  var form = document.getElementById('coopForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName');
+    var topic = document.getElementById('fTopic');
+    if(!name.value.trim()){
+      name.focus();
+      showToast('请先填写您的称呼');
+      return;
+    }
+    if(!topic.value.trim()){
+      topic.focus();
+      showToast('请简要说明拍摄选题');
+      return;
+    }
+    showToast('合作意向已提交，我们将在三个工作日内回复');
+    form.reset();
+  });
+
+  /* ===== 作者信息弹窗 ===== */
+  var modal = document.getElementById('authorModal');
+  var openBtn = document.getElementById('openAuthor');
+  var closeBtn = document.getElementById('closeAuthor');
+  function openModal(){
+    modal.classList.add('show');
+    closeBtn.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    openBtn.focus();
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* ===== FAQ 单项展开（同一时间只开一个） ===== */
+  var detailsList = Array.prototype.slice.call(document.querySelectorAll('#faq details'));
+  detailsList.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        detailsList.forEach(function(other){ if(other !== d) other.open = false; });
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
